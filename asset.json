@@ -1,24 +1,22 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "screen",
   "title": "Screen",
   "description": "Flat computer screens for Blender and Cycles: off, or on with a plain fade.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/screen",
-  "tags": [
-    "2000s",
-    "computer",
-    "display",
-    "laptop",
-    "modern",
-    "monitor",
-    "screen"
-  ],
+  "tags": ["2000s", "computer", "display", "laptop", "modern", "monitor", "screen"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Blue screen on", "kind": "material", "file": "Screen.blend", "attributes": ["grime"]},
+      {"name": "Dark screen on", "kind": "material", "file": "Screen.blend", "attributes": ["grime"]},
+      {"name": "Screen off", "kind": "material", "file": "Screen.blend", "attributes": ["grime"]},
+      {"name": "White screen on", "kind": "material", "file": "Screen.blend", "attributes": ["grime"]}
+    ]
   }
 }
